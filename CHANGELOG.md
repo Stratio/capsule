@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (upcoming)
+
+* [PLT-5596] Fix HIGH CVE-2026-39821 (golang.org/x/net and Go stdlib): bump Go to 1.26.11, golang.org/x/net to v0.63.0, google.golang.org/grpc to v1.83.1 and golang.org/x/text to v0.44.0
+
 ## 1.0.1 (2026-11-10)
 
 * [PLT-5268] Fix HIGH CVE-2026-4738 in zlib: no Dockerfile changes needed, rebuilding picks up zlib 1.4-r0, now published in the Alpine 3.22 stable repo, through the `apk upgrade` already present in the image

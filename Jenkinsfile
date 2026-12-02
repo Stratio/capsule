@@ -2,7 +2,7 @@
 
 hose {
     EMAIL = 'platform@stratio.com'
-    BUILDTOOL_IMAGE = 'golang:1.26.4'
+    BUILDTOOL_IMAGE = 'golang:1.26.11'
     BUILDTOOL = 'make'
     DEVTIMEOUT = 30
     ANCHORE_POLICY = "production"
