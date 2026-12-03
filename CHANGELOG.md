@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.2 (upcoming)
+## 1.0.2 (2026-12-03)
 
 * [PLT-5596] Fix HIGH CVE-2026-39821 (golang.org/x/net and Go stdlib): bump Go to 1.26.11, golang.org/x/net to v0.63.0, google.golang.org/grpc to v1.83.1 and golang.org/x/text to v0.44.0
 
