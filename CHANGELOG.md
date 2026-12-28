@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 (upcoming)
+
+* [PLT-6085] Fix HIGH GHSA-xh24-9qpg-8w28 in github.com/go-openapi/swag/jsonutils: bump it to v0.27.1 (and swag/conv and swag/typeutils, required by it), without upgrading capsule to a new minor
+
 ## 1.0.2 (2026-12-03)
 
 * [PLT-5596] Fix HIGH CVE-2026-39821 (golang.org/x/net and Go stdlib): bump Go to 1.26.11, golang.org/x/net to v0.63.0, google.golang.org/grpc to v1.83.1 and golang.org/x/text to v0.44.0
