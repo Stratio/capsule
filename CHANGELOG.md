@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.3 (upcoming)
+## 1.0.3 (2026-12-28)
 
 * [PLT-6085] Fix HIGH GHSA-xh24-9qpg-8w28 in github.com/go-openapi/swag/jsonutils and HIGH GHSA-hwp8-w8pv-xq8f in github.com/go-openapi/swag/yamlutils: bump both to v0.27.1 (and swag/conv and swag/typeutils, required by jsonutils), without upgrading capsule to a new minor
 
